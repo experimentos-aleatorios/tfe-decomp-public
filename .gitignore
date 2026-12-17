@@ -1,0 +1,17 @@
+/build/out/
+/game/
+/sdk/
+*.nrg
+*.iso
+*.cue
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.map
+*.log
+__pycache__/
+*.pyc
